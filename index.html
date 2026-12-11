@@ -87,6 +87,29 @@
     border-radius:var(--r); aspect-ratio:4/5; object-fit:cover; object-position:center 20%; width:100%;
     box-shadow:0 24px 50px -20px rgba(76,29,149,0.35);
   }
+
+  /* ---------- HERO — VÍDEO VERTICAL ESTILO REELS ---------- */
+  .hero-phone{
+    width:100%; max-width:340px; margin:0 auto; position:relative;
+    border:10px solid var(--ink); border-radius:36px; overflow:hidden; background:#000;
+    box-shadow:0 24px 50px -20px rgba(76,29,149,0.35);
+  }
+  .hero-phone video{ width:100%; aspect-ratio:9/16; display:block; background:#000; object-fit:cover; }
+  .hero-phone .phone-hook{
+    position:absolute; left:0; right:0; bottom:0; z-index:2; pointer-events:none;
+    padding:44px 18px 16px; margin:0; color:#fff; font-weight:600; font-size:0.98rem; line-height:1.4; text-align:left;
+    background:linear-gradient(to top, rgba(0,0,0,0.78), rgba(0,0,0,0));
+    text-shadow:0 1px 6px rgba(0,0,0,0.6);
+  }
+  .hero-sound{
+    position:absolute; top:12px; right:12px; z-index:3;
+    background:rgba(0,0,0,0.65); color:#fff; text-decoration:none;
+    font-family:'Space Mono', monospace; font-size:0.72rem; font-weight:700;
+    padding:8px 12px; border-radius:999px; backdrop-filter:blur(2px);
+  }
+  .hero-phone-caption{ margin-top:16px; text-align:center; font-family:'Space Mono', monospace; font-size:0.74rem; font-weight:700; }
+  .hero-phone-caption a{ color:var(--ink-soft); }
+
   .hero-badge{
     position:absolute; bottom:-20px; left:-20px;
     background:var(--bg); border:1px solid var(--line); border-radius:999px;
@@ -170,8 +193,6 @@
     font-family:'Space Mono', monospace; font-size:0.65rem; font-weight:700; padding:6px 12px; border-radius:999px;
   }
   .plano-nome{ font-family:'Fraunces', serif; font-size:1.2rem; font-weight:600; }
-  .plano-preco{ font-family:'Space Mono', monospace; font-size:1.7rem; font-weight:700; color:var(--ink); margin:12px 0 4px; }
-  .plano-preco span{ font-size:0.8rem; font-weight:400; color:var(--ink-soft); }
   .plano-desc{ font-size:0.8rem; color:var(--ink-soft); margin-bottom:18px; }
   .plano-lista{ list-style:none; font-size:0.9rem; color:var(--ink-soft); line-height:2; flex-grow:1; }
   .plano-lista li::before{ content:"— "; color:var(--gold); }
@@ -203,6 +224,7 @@
         <a href="#oque">O que produzo</a>
         <a href="#portfolio">Portfólio</a>
         <a href="#planos">Planos</a>
+        <a href="/terapias/">Terapias</a>
       </div>
       <a href="https://wa.me/message/FEQ2BBKIXH4PC1" target="_blank" rel="noreferrer" class="nav-cta">Solicitar orçamento</a>
     </div>
@@ -217,12 +239,17 @@
         <div class="hero-ctas">
           <a href="https://wa.me/message/FEQ2BBKIXH4PC1" target="_blank" rel="noreferrer" class="btn-primary">Solicitar orçamento</a>
           <a href="#portfolio" class="btn-ghost">Ver portfólio</a>
+          <a href="/terapias/" class="btn-ghost">Terapias integrativas</a>
         </div>
         <p class="trust-line">12 anos de experiência em comunicação e vendas</p>
       </div>
       <div class="hero-photo-wrap">
-        <iframe class="hero-photo" style="border:none;background:#000;" src="https://www.youtube.com/embed/lnu3Tf0ktZw" title="Conheça minha jornada" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <div class="hero-phone">
+          <video src="videos/ugc/manifesto-ugc.mp4" autoplay muted loop playsinline controls preload="metadata" title="Manifesto UGC"></video>
+          <p class="phone-hook">Sou a Adriane — vídeos que parecem indicação de amiga e vendem como anúncio</p>
+        </div>
         <div class="hero-badge"><span class="dot"></span> Disponível para novos projetos</div>
+        <p class="hero-phone-caption"><a href="https://www.instagram.com/reel/Davq3OrxC0H/" target="_blank" rel="noopener">Manifesto UGC · @adricambuy — ver no Instagram</a></p>
       </div>
     </div>
   </section>
@@ -367,7 +394,56 @@
     </div>
   </section>
 
-  <section class="section" style="background:var(--paper);">
+  
+  <!-- EDITAR AQUI: vídeos do Instagram adicionados em 11/12/2026 -->
+  <style>
+    #videos-instagram .video-card video{ width:100%; aspect-ratio:9/16; display:block; background:#000; object-fit:cover; }
+  </style>
+  <section id="videos-instagram" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Do Instagram</div>
+        <h2 class="section-title">Os vídeos que estão no ar no Instagram</h2>
+        <p style="margin-top:14px; color:var(--ink-soft); max-width:640px;">Os mesmos trabalhos do portfólio, hospedados aqui no site — aperte o play direto aqui.</p>
+      </div>
+      <div class="video-wall">
+        <div class="video-card">
+          <video src="videos/ugc/manifesto-ugc.mp4" controls preload="metadata" playsinline></video>
+          <div class="video-caption">Manifesto UGC · 13/07/2026 · 112 curtidas · 16 comentários</div>
+        </div>
+        <div class="video-card">
+          <video src="videos/ugc/eudora-siage.mp4" controls preload="metadata" playsinline></video>
+          <div class="video-caption">Eudora Siàge — Ultra Bond Reset · 02/09/2026 · 50 curtidas · 4 comentários</div>
+        </div>
+        <div class="video-card">
+          <video src="videos/ugc/usezbaby-1212.mp4" controls preload="metadata" playsinline></video>
+          <div class="video-caption">@usezbaby — canguru, promo 12.12 · 10/12/2026 · 60 curtidas · 2 comentários</div>
+        </div>
+        <div class="video-card">
+          <video src="videos/ugc/usezbaby-cupom.mp4" controls preload="metadata" playsinline></video>
+          <div class="video-caption">@usezbaby — canguru, cupom ADRIANE10 · 01/11/2026 · 53 curtidas · 1 comentário</div>
+        </div>
+        <div class="video-card">
+          <video src="videos/ugc/potere.mp4" controls preload="metadata" playsinline></video>
+          <div class="video-caption">Potere Semijoias — unboxing · 21/07/2026 · 45 curtidas · 10 comentários</div>
+        </div>
+        <div class="video-card">
+          <video src="videos/ugc/ano-zero.mp4" controls preload="metadata" playsinline></video>
+          <div class="video-caption">Ano Zero — macacões para bebê · 16/08/2026 · 37 curtidas · 6 comentários</div>
+        </div>
+        <div class="video-card">
+          <video src="videos/ugc/dalle.mp4" controls preload="metadata" playsinline></video>
+          <div class="video-caption">Dalle Supermercados — Dia dos Pais · 08/08/2026 · 33 curtidas</div>
+        </div>
+        <div class="video-card">
+          <video src="videos/ugc/bastidores.mp4" controls preload="metadata" playsinline></video>
+          <div class="video-caption">Bastidores da criação UGC · 15/07/2026 · 44 curtidas · 4 comentários</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="section" style="background:var(--paper);">
     <div class="wrap">
       <div class="section-head">
         <div class="eyebrow">Depoimentos</div>
@@ -399,7 +475,7 @@
       <div class="planos-grid">
         <div class="plano-card">
           <h3 class="plano-nome">Plano Inicial</h3>
-          <p class="plano-preco">R$350 <span>/ vídeo</span></p>
+          
           <p class="plano-desc">Ideal pra testar o formato UGC com a sua marca</p>
           <ul class="plano-lista">
             <li>Filmagem em 2 formatos</li>
@@ -407,12 +483,12 @@
             <li>Iluminação</li>
             <li>Edição</li>
           </ul>
-          <a href="https://wa.me/message/FEQ2BBKIXH4PC1" target="_blank" rel="noreferrer" class="plano-cta">Contratar</a>
+          <a href="https://wa.me/message/FEQ2BBKIXH4PC1" target="_blank" rel="noreferrer" class="plano-cta">Solicitar orçamento</a>
         </div>
         <div class="plano-card destaque">
           <span class="destaque-flag">Mais completo</span>
           <h3 class="plano-nome">Plano Premium</h3>
-          <p class="plano-preco">R$800 <span>/ vídeo</span></p>
+          
           <p class="plano-desc">Com aparição da minha imagem no vídeo</p>
           <ul class="plano-lista">
             <li>Filmagem em 2 formatos</li>
@@ -422,11 +498,11 @@
             <li>Captação de áudio</li>
             <li>Minha imagem</li>
           </ul>
-          <a href="https://wa.me/message/FEQ2BBKIXH4PC1" target="_blank" rel="noreferrer" class="plano-cta">Contratar</a>
+          <a href="https://wa.me/message/FEQ2BBKIXH4PC1" target="_blank" rel="noreferrer" class="plano-cta">Solicitar orçamento</a>
         </div>
         <div class="plano-card">
           <h3 class="plano-nome">Plano Intermediário</h3>
-          <p class="plano-preco">R$650 <span>/ vídeo</span></p>
+          
           <p class="plano-desc">Com captação de áudio ambiente</p>
           <ul class="plano-lista">
             <li>Filmagem em 2 formatos</li>
@@ -435,10 +511,10 @@
             <li>Edição</li>
             <li>Captação de áudio</li>
           </ul>
-          <a href="https://wa.me/message/FEQ2BBKIXH4PC1" target="_blank" rel="noreferrer" class="plano-cta">Contratar</a>
+          <a href="https://wa.me/message/FEQ2BBKIXH4PC1" target="_blank" rel="noreferrer" class="plano-cta">Solicitar orçamento</a>
         </div>
       </div>
-      <p class="planos-note">Valores de referência para início de parceria — envie o briefing pra receber uma proposta sob medida.</p>
+      <p class="planos-note">Envie o briefing pra receber uma proposta sob medida.</p>
     </div>
   </section>
 
@@ -452,6 +528,7 @@
       </div>
       <p class="footer-socials">
         <a href="https://instagram.com/adricambuy" target="_blank" rel="noreferrer">📷 @adricambuy</a>
+        <a href="/terapias/">🦋 Terapias integrativas</a>
       </p>
       <p class="footer-bottom">© 2026 Adriane Cambuy. Todos os direitos reservados.</p>
     </div>
